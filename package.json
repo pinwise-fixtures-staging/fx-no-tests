@@ -1,0 +1,10 @@
+{
+  "name": "fx-no-tests",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {},
+  "dependencies": {
+    "axios": "0.27.2"
+  }
+}
